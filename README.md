@@ -1,16 +1,16 @@
-# Bonjour, moi c’est Cheick 👋
+# Bonjour, moi c’est OUEDRAOGO Bonaventure Cheick Hamed
 
-Je suis étudiant en informatique passionné par le web, le backend et la cybersécurité et un peu par les cryptos
+Je suis étudiant en informatique passionné par le web, le backend, l'IA et la cybersécurité et un peu par les cryptos (whai ça fait beaucoup mais l'informatique, c'est tellement passionant)
 
-## 🔧 Technologies que j’utilise :
-- 🖥️ HTML, CSS, JavaScript
-- 🐍 Python
-- 🦀 Rust
-- React js
+## Technologies et framework que j’utilise :
+- Laravel, React js, Vue js
 - React Native
-- Express.js
-- 🐘 PostgreSQL
+- node js, fastAPI
+- Pytorch
+- PostgreSQL,mySQL
 
 
-## 📫 Me contacter :
+## Me contacter :
 - Email : bonaventureOuedraogo@outlook.com
+
+(Que ce soit pour une oportunité ou parler de tout vous pouvez me contactez)(l'orthographe, c'est pas un point fort, désolé pour les fautes, d'orthographe)
