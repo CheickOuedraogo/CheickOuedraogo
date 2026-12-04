@@ -5,7 +5,7 @@ Diplômé en informatique, en Master Data Science. Je construis des logiciels co
 du modèle au produit : réseaux de neurones qui tournent dans le navigateur, applications
 de bureau natives pour Linux, web et API.
 
-[cheick.dev](https://cheick.dev) · [LinkedIn](https://www.linkedin.com/in/bonaventure-cheick-hamed-ouedraogo-4315b4415) · [ORCID](https://orcid.org/0009-0001-5846-1120) · [bonaventureOuedraogo@outlook.com](mailto:bonaventureOuedraogo@outlook.com)
+[cheick.dev](https://cheick.dev) · [LinkedIn](https://www.linkedin.com/in/bonaventure-cheick-hamed-ouedraogo-4315b4415) · [ORCID](https://orcid.org/0009-0001-5846-1120) · [Kaggle](https://www.kaggle.com/bocheik) · [bonaventureOuedraogo@outlook.com](mailto:bonaventureOuedraogo@outlook.com)
 
 Ouvert aux stages, aux missions freelance et aux postes en ingénierie logicielle, data ou IA.
 
