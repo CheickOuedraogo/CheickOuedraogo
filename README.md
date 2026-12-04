@@ -1,23 +1,33 @@
-# Bonjour, moi c’est OUEDRAOGO Bonaventure Cheick Hamed
+# Cheick Ouedraogo
 
-Je suis étudiant en informatique passionné par le web, le backend, l'IA et la cybersécurité et un peu par les cryptos (whai ça fait beaucoup mais l'informatique, c'est tellement passionant)
+**Ingénieur logiciel orienté Data et IA**, à Bobo-Dioulasso, Burkina Faso.
+Diplômé en informatique, en Master Data Science. Je construis des logiciels complets,
+du modèle au produit : réseaux de neurones qui tournent dans le navigateur, applications
+de bureau natives pour Linux, web et API.
 
-## Portfolio : [cheick.dev](https://cheick.dev)
+[cheick.dev](https://cheick.dev) · [LinkedIn](https://www.linkedin.com/in/bonaventure-cheick-hamed-ouedraogo-4315b4415) · [ORCID](https://orcid.org/0009-0001-5846-1120) · [bonaventureOuedraogo@outlook.com](mailto:bonaventureOuedraogo@outlook.com)
 
-Quelques projets, chacun avec sa page :
-- [Ink](https://cheick.dev/projets/ink) : un réseau de neurones qui reconnaît un chiffre dessiné, directement dans le navigateur
-- [Sillon](https://cheick.dev/projets/sillon) : un lecteur de musique local pour Linux et Windows
-- [Pomo](https://cheick.dev/projets/pomo) : un minuteur pomodoro pour Arch Linux et Omarchy
+Ouvert aux stages, aux missions freelance et aux postes en ingénierie logicielle, data ou IA.
 
-## Technologies et framework que j’utilise :
-- Laravel, React js, Vue js
-- React Native
-- node js, fastAPI
-- Pytorch
-- PostgreSQL,mySQL
+## Projets
 
+| Projet | Ce que c'est | Stack |
+| --- | --- | --- |
+| [**Ink**](https://cheick.dev/projets/ink) | Dessine un chiffre, un réseau de neurones le reconnaît en direct dans le navigateur, avec une vue de l'intérieur du réseau. 99,55 % de précision sur MNIST. | PyTorch · ONNX Runtime Web · React |
+| [**Sillon**](https://cheick.dev/projets/sillon) | Lecteur de musique local pour Linux et Windows : bibliothèque, playlists, paroles synchronisées. Sans compte, sans publicité, hors ligne. | Rust · Tauri · Svelte |
+| [**Pomo**](https://cheick.dev/projets/pomo) | Minuteur pomodoro natif pour Arch Linux et Omarchy, qui suit le thème et la langue du bureau. | C++ · Qt Quick · QML |
 
-## Me contacter :
-- Email : bonaventureOuedraogo@outlook.com
+Chaque projet a sa page sur [cheick.dev](https://cheick.dev), avec captures et téléchargements.
 
-(Que ce soit pour une oportunité ou parler de tout vous pouvez me contactez)(l'orthographe, c'est pas un point fort, désolé pour les fautes, d'orthographe)
+## Outils
+
+- **Data et IA** : Python, PyTorch, ONNX
+- **Logiciel** : Rust, C++, TypeScript, Tauri, Qt Quick
+- **Web et API** : Next.js, React, Vue.js, Svelte, FastAPI, Laravel, Node.js
+- **Mobile** : Flutter, React Native
+- **Données** : PostgreSQL, MySQL, MongoDB
+- **Au quotidien** : Arch Linux, Hyprland, Git
+
+---
+
+<sub>**In English.** Software engineer focused on data and AI, based in Bobo-Dioulasso, Burkina Faso, and currently studying for a Master's in Data Science. I build end-to-end software, from the model to the product. Open to internships, freelance work and full-time roles. Portfolio: [cheick.dev](https://cheick.dev).</sub>
